@@ -15,6 +15,10 @@ In a general sense, bidcat creates a betting block of a specific type of betting
     bc.createBetBlock(1)
     bc.passBet(1, "twitchplayspokemon", "blue", 100)
 
-But say streamer wants to raise his bet. No problem. when passing the new bet, bc.passBet(1, "twitchplayspokemon", "blue", 400), bidCat sees it as valid and overwrites the current bid entry.
+But say streamer wants to raise his bet. No problem. when passing the new bet, 
+
+    bc.passBet(1, "twitchplayspokemon", "blue", 400)
+
+..bidCat sees it as valid and overwrites the current bid entry.
 
 passing a bet has the potential to raise an exception (which infobot may or may not report) such as already bidding on the other team. For this example, exceptions like not having enough money should **not** be handled in this library.
